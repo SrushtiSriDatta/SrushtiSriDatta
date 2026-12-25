@@ -30,7 +30,8 @@
 
 - 🎓 **BE Honours in Electronics & Communication**, VTU
 - 🔧 Equally at home with **hardware** (circuits, embedded systems) and **software** (web development)
-- 💻 Full Stack Web Development Intern at **VrishankSoft Pvt. Ltd.**
+- 💻 Former Full Stack Web Development Intern at **VrishankSoft Pvt. Ltd.** (Feb–May 2026)
+- 🧩 Solving the **GFG Problem of the Day** and **LeetCode Daily** in Python ([solutions](https://github.com/SrushtiSriDatta/POTD-GFG-LeetCode))
 - 🏆 **Altium Global Scholarship 2025** & **Gita Chaitanya Merit Scholarship**
 - 📄 Paper published at **ECMI 2026**: *Intelligent Energy Meter System for Theft and Tamper Prevention*
 - 📫 **srushtisridatta26@gmail.com**
@@ -69,8 +70,6 @@ motto: "Bridging circuits and code"
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black" alt="EJS" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
@@ -80,15 +79,15 @@ motto: "Bridging circuits and code"
 <table>
 <tr>
 <td width="140" align="center" valign="middle">
-  <a href="https://srushtisridatta.github.io/ArcScribe/"><img src="https://raw.githubusercontent.com/SrushtiSriDatta/ArcScribe/main/icon-192.png" width="110" alt="ArcScribe icon" /></a>
+  <a href="https://github.com/SrushtiSriDatta/ArcScribe"><img src="https://raw.githubusercontent.com/SrushtiSriDatta/ArcScribe/main/www/icons/icon-192.png" width="110" alt="ArcScribe icon" /></a>
 </td>
 <td valign="middle">
 
-**My own free, offline-first handwriting and notes app for tablets**, installable from the browser.
-Pressure-sensitive pens, PDF annotation, 19 paper templates, lasso, shapes, rich text, OCR and a study workspace with flashcards and quizzes.
+**My own free handwriting and notes app for Android tablets.** It works fully offline.
+Pressure-sensitive pens, PDF annotation, page templates, lasso, shapes, text boxes, sticky notes and tape that hides answers for revision.
 Notes stay on the device.
 
-<a href="https://srushtisridatta.github.io/ArcScribe/"><img src="https://img.shields.io/badge/Open%20the%20app-DB2777?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open ArcScribe" /></a>
+<a href="https://github.com/SrushtiSriDatta/ArcScribe/releases/latest/download/ArcScribe.apk"><img src="https://img.shields.io/badge/Download%20APK-DB2777?style=for-the-badge&logo=android&logoColor=white" alt="Download the ArcScribe APK" /></a>
 <a href="https://github.com/SrushtiSriDatta/ArcScribe"><img src="https://img.shields.io/badge/Source-111827?style=for-the-badge&logo=github&logoColor=white" alt="ArcScribe source" /></a>
 
 </td>
@@ -108,10 +107,12 @@ Notes stay on the device.
 
 | Project | What it does | Tech |
 |---------|--------------|------|
-| [**ArcScribe**](https://github.com/SrushtiSriDatta/ArcScribe) | Offline-first handwriting & notes app for tablets (PWA) | JavaScript, Canvas, IndexedDB, PDF.js |
+| [**ArcScribe**](https://github.com/SrushtiSriDatta/ArcScribe) | Offline handwriting & notes app for Android tablets | JavaScript, HTML, CSS, Capacitor, PDF.js |
 | [**Extending Tamper Detection with Edge AI**](https://github.com/SrushtiSriDatta/Extending-Tamper-Detection-with-Edge-AI) | ML-based tamper/theft detection for smart energy meters, deployed as a quantized model for edge inference | Python, TensorFlow, scikit-learn, TFLite |
 | [**WriteHub**](https://github.com/SrushtiSriDatta/WriteHub) | Full-stack blog platform with admin dashboard, comments, search and contact form | Node.js, Express, MongoDB, EJS |
-| [**Smart Energy Meter**](https://github.com/SrushtiSriDatta/Smart-Engery-Meter) | IoT energy meter with theft detection, GSM alerts & ThingSpeak cloud monitoring (EMIC 2026) | ESP32, Arduino, GSM, ThingSpeak |
+| [**Smart Energy Meter**](https://github.com/SrushtiSriDatta/Smart-Engery-Meter) | IoT energy meter with theft detection, GSM alerts & ThingSpeak cloud monitoring (ECMI 2026) | ESP32, Arduino, GSM, ThingSpeak |
+| [**POTD: GFG + LeetCode**](https://github.com/SrushtiSriDatta/POTD-GFG-LeetCode) | Daily data structures and algorithms practice | Python |
+| [**Java Full Stack Exercises**](https://github.com/SrushtiSriDatta/learning-program-solutions) | Weekly solutions from the Cognizant Digital Nurture program | Java, JUnit, Mockito, PostgreSQL |
 | **WiFi Secure Communication Using RSA** | Secure WiFi communication using RSA public-key cryptography with encryption and authentication | ESP32, C++, RSA |
 | **Traffic Control System** | 8052 microcontroller traffic-light system simulated in Multisim, written in assembly | 8052, Multisim, Assembly |
 
@@ -137,10 +138,6 @@ Notes stay on the device.
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SrushtiSriDatta&theme=radical&hide_border=true" alt="GitHub streak" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SrushtiSriDatta&label=Profile%20views&color=db2777&style=for-the-badge" alt="Profile views" />
 </p>
 
 <!-- Footer -->
