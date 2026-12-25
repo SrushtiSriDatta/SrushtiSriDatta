@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/SrushtiSriDatta">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=F472B6&center=true&vCenter=true&width=620&lines=Bridging+circuits+and+code+%E2%9A%A1;Embedded+systems+%E2%80%A2+IoT+%E2%80%A2+Edge+AI;Full-stack+web+developer;Building+ArcScribe%2C+my+own+notes+app+%E2%9C%8D%EF%B8%8F" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=F472B6&center=true&vCenter=true&width=620&lines=Bridging+circuits+and+code+%E2%9A%A1;Embedded+systems+%E2%80%A2+IoT+%E2%80%A2+Edge+AI;Full-stack+web+developer;Building+BEVY+%F0%9F%8C%B1+and+ArcScribe+%E2%9C%8D%EF%B8%8F" alt="Typing intro" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@ loves:
   - Embedded systems & IoT
   - Edge AI
   - Full-stack web apps
-currently_building: ArcScribe
+currently_building: BEVY & ArcScribe
 motto: "Bridging circuits and code"
 ```
 
@@ -71,6 +71,29 @@ motto: "Bridging circuits and code"
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black" alt="EJS" />
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+## 🌱 Featured: BEVY
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle">
+  <a href="https://github.com/SrushtiSriDatta/BEVY"><img src="https://raw.githubusercontent.com/SrushtiSriDatta/BEVY/main/icons/icon-192.png" width="110" alt="BEVY icon" /></a>
+</td>
+<td valign="middle">
+
+**My own private day planner and tiny mentor for your phone.** *Be a better version of yourself.*
+Type a plan in plain words and BEVY turns it into reminders, streaks and a visual map of your day. It also tracks weekly goals, groceries, sleep and screen time.
+No account, no ads, no tracking. Everything stays on the device.
+
+<a href="https://github.com/SrushtiSriDatta/BEVY/releases/latest/download/BEVY.apk"><img src="https://img.shields.io/badge/Download%20APK-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download the BEVY APK" /></a>
+<a href="https://srushtisridatta.github.io/BEVY/"><img src="https://img.shields.io/badge/Open%20in%20browser-DB2777?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open BEVY in the browser" /></a>
+<a href="https://github.com/SrushtiSriDatta/BEVY"><img src="https://img.shields.io/badge/Source-111827?style=for-the-badge&logo=github&logoColor=white" alt="BEVY source" /></a>
+
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -107,6 +130,7 @@ Notes stay on the device.
 
 | Project | What it does | Tech |
 |---------|--------------|------|
+| [**BEVY**](https://github.com/SrushtiSriDatta/BEVY) | Private day planner with reminders, streaks and a visual map, for Android and the browser | JavaScript, HTML, CSS, Java, Capacitor |
 | [**ArcScribe**](https://github.com/SrushtiSriDatta/ArcScribe) | Offline handwriting & notes app for Android tablets | JavaScript, HTML, CSS, Capacitor, PDF.js |
 | [**Extending Tamper Detection with Edge AI**](https://github.com/SrushtiSriDatta/Extending-Tamper-Detection-with-Edge-AI) | ML-based tamper/theft detection for smart energy meters, deployed as a quantized model for edge inference | Python, TensorFlow, scikit-learn, TFLite |
 | [**WriteHub**](https://github.com/SrushtiSriDatta/WriteHub) | Full-stack blog platform with admin dashboard, comments, search and contact form | Node.js, Express, MongoDB, EJS |
