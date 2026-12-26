@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/terminal-phone.svg">
-  <img src="assets/terminal.svg" width="100%" alt="A terminal card. Left: a portrait of Srushti SriDatta made of text characters. Right: ECE engineer who builds circuits, firmware, web and Android apps. BE Honours in ECE, VTU. Interned at VrishankSoft. Made BEVY, ArcScribe, an energy meter, Edge AI theft detection and WriteHub. It ends with: new solution coming soon!">
+  <img src="assets/terminal.svg" width="100%" alt="A terminal card. Left: a portrait of Srushti SriDatta made of text characters. Right: ECE engineer who builds circuits, firmware, web and Android apps. B.E. Honours in ECE, VTU. Interned at VrishankSoft. Made BEVY, ArcScribe, an energy meter, Edge AI theft detection and WriteHub. It ends with: new solution coming soon!">
 </picture>
 
 <p align="center">
@@ -72,6 +72,17 @@ Nothing happens. **You found the gap.** No sensor trips, because each day looks 
 
 <sub>Real rules and messages from [our code](https://github.com/SrushtiSriDatta/Smart-Engery-Meter). Built with my project team, published at ECMI 2026 ([paper](https://ieeexplore.ieee.org/document/11603061)).</sub>
 
+## 🧠 What I'm curious about
+
+<p align="center">
+  <img src="assets/curious-efficient.svg" width="49%" alt="Efficient AI: big models, tiny chips">
+  <img src="assets/curious-agents.svg" width="49%" alt="AI agents and RAG: look it up first, then answer">
+  <img src="assets/curious-multimodal.svg" width="49%" alt="Multimodal AI: it sees, it hears, it reads">
+  <img src="assets/curious-maths.svg" width="49%" alt="Maths: can't get enough of it">
+</p>
+
+I got an AI model under 4 KB, and now I want to know how far that idea can go. **Working on something like this? [Tell me about it](mailto:srushtisridatta26@gmail.com).**
+
 ## 🧰 My toolbox
 
 <p align="center">
@@ -89,7 +100,7 @@ Nothing happens. **You found the gap.** No sensor trips, because each day looks 
 
 ## 💛 About me
 
-- 🎓 **BE Honours in Electronics & Communication**, VTU
+- 🎓 **B.E. Honours in Electronics and Communication Engineering**, VTU
 - 🔧 I wire the sensor, write the firmware **and** build the app people see
 - 💻 Interned at **VrishankSoft** as a full-stack web developer (Feb to May 2026)
 - 📄 Co-authored a paper at **ECMI 2026** on catching electricity theft
