@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://github.com/SrushtiSriDatta/BEVY"><img src="assets/card-bevy.svg" width="49%" alt="BEVY: a day planner with opinions"></a>
   <a href="https://github.com/SrushtiSriDatta/ArcScribe"><img src="assets/card-arcscribe.svg" width="49%" alt="ArcScribe: handwriting app, free and offline"></a>
-  <a href="https://github.com/SrushtiSriDatta/Smart-Engery-Meter"><img src="assets/card-meter.svg" width="49%" alt="Smart Energy Meter: cuts the power on thieves. ECMI 2026"></a>
+  <a href="https://github.com/SrushtiSriDatta/Smart-Energy-Meter"><img src="assets/card-meter.svg" width="49%" alt="Smart Energy Meter: cuts the power on thieves. ECMI 2026"></a>
   <a href="https://github.com/SrushtiSriDatta/Extending-Tamper-Detection-with-Edge-AI"><img src="assets/card-edge.svg" width="49%" alt="Edge AI detector: spots theft in under 4 KB"></a>
   <a href="https://github.com/SrushtiSriDatta/WriteHub"><img src="assets/card-writehub.svg" width="49%" alt="WriteHub: a blog with its own dashboard"></a>
   <a href="https://github.com/SrushtiSriDatta/POTD-GFG-LeetCode"><img src="assets/card-potd.svg" width="49%" alt="Daily problems: GFG and LeetCode, one a day"></a>
@@ -70,7 +70,7 @@ Nothing happens. **You found the gap.** No sensor trips, because each day looks 
 
 </details>
 
-<sub>Real rules and messages from [our code](https://github.com/SrushtiSriDatta/Smart-Engery-Meter). Built with my project team, published at ECMI 2026 ([paper](https://ieeexplore.ieee.org/document/11603061)).</sub>
+<sub>Real rules and messages from [our code](https://github.com/SrushtiSriDatta/Smart-Energy-Meter). Built with my project team, published at ECMI 2026 ([paper](https://ieeexplore.ieee.org/document/11603061)).</sub>
 
 ## 🧠 What I'm curious about
 
