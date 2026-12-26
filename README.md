@@ -30,14 +30,14 @@
 
 ## ⚡ Try to steal electricity from my meter
 
-<img src="assets/meter-normal.svg" width="50%" alt="The meter's display reads 0.42 A, 230 V and 96.6 W.">
+<img src="assets/meter-scene.svg" width="100%" alt="A power line feeds the meter and the meter feeds a house. A masked thief creeps up, and the meter says: I can see you.">
 
 It's running right now. Pick your move, thief. 😏
 
 <details>
 <summary>🔧 <b>Open the case and rewire it</b></summary>
 <br>
-<img src="assets/meter-theft.svg" width="100%" alt="Display: theft alert, power cut off. SMS: Theft Alert: Unauthorized access detected!">
+<img src="assets/meter-theft.svg" width="62%" alt="Display: theft alert, power cut off. SMS: Theft Alert: Unauthorized access detected!">
 
 A reed switch felt the case open. The relay cut the power and the owner already knows.
 
@@ -46,7 +46,7 @@ A reed switch felt the case open. The relay cut the power and the owner already 
 <details>
 <summary>🧲 <b>Hold a strong magnet against it</b></summary>
 <br>
-<img src="assets/meter-theft.svg" width="100%" alt="Display: theft alert, power cut off. SMS: Theft Alert: Unauthorized access detected!">
+<img src="assets/meter-theft.svg" width="62%" alt="Display: theft alert, power cut off. SMS: Theft Alert: Unauthorized access detected!">
 
 Old trick. A Hall sensor is listening for exactly that.
 
@@ -55,7 +55,7 @@ Old trick. A Hall sensor is listening for exactly that.
 <details>
 <summary>🔌 <b>Plug in more than it allows</b></summary>
 <br>
-<img src="assets/meter-fault.svg" width="100%" alt="Display: fault, reset required. SMS: Load exceeded 200W. Power cut off permanently. Reset required.">
+<img src="assets/meter-fault.svg" width="62%" alt="Display: fault, reset required. SMS: Load exceeded 200W. Power cut off permanently. Reset required.">
 
 Over 200 W, the relay trips and stays off until someone resets it.
 
@@ -64,7 +64,7 @@ Over 200 W, the relay trips and stays off until someone resets it.
 <details>
 <summary>🤫 <b>Take only a little, every day</b></summary>
 <br>
-<img src="assets/meter-normal.svg" width="50%" alt="The meter's display still reads 0.42 A, 230 V and 96.6 W.">
+<img src="assets/meter-normal.svg" width="31%" alt="The meter's display still reads 0.42 A, 230 V and 96.6 W.">
 
 Nothing happens. **You found the gap.** No sensor trips, because each day looks normal by itself. That's why I started [training a model](https://github.com/SrushtiSriDatta/Extending-Tamper-Detection-with-Edge-AI) to spot the pattern, small enough to fit on the meter's own chip.
 
