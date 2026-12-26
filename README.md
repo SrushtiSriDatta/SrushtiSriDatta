@@ -3,16 +3,39 @@
   <img src="assets/terminal.svg" width="100%" alt="A terminal card. Left: a portrait of Srushti SriDatta made of text characters. Right: ECE engineer who builds circuits, firmware, web and Android apps. BE Honours in ECE, VTU. Interned at VrishankSoft. Made BEVY, ArcScribe, an energy meter, Edge AI theft detection and WriteHub. It ends with: new solution coming soon!">
 </picture>
 
-**[Portfolio](https://srushtisridatta.github.io/)** &nbsp;&nbsp; **[Demo videos](https://srushtisridatta.github.io/#demos)** &nbsp;&nbsp; **[Resume](https://github.com/SrushtiSriDatta/SrushtiSriDatta/raw/main/Srushti_SriDatta_Resume.pdf)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/srushti-sridatta-65275527b/)** &nbsp;&nbsp; **[Email](mailto:srushtisridatta26@gmail.com)**
+<p align="center">
+  <a href="https://srushtisridatta.github.io/"><img src="https://img.shields.io/badge/Portfolio-1E6B45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://srushtisridatta.github.io/#demos"><img src="https://img.shields.io/badge/Demo%20videos-DB2777?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo videos"></a>
+  <a href="https://github.com/SrushtiSriDatta/SrushtiSriDatta/raw/main/Srushti_SriDatta_Resume.pdf"><img src="https://img.shields.io/badge/Resume-F59E0B?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/srushti-sridatta-65275527b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:srushtisridatta26@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## Try to steal electricity from my meter
+## 🚀 Things I made
 
-It is running now. Pick your move.
+<p align="center">
+  <a href="https://github.com/SrushtiSriDatta/BEVY"><img src="assets/card-bevy.svg" width="49%" alt="BEVY: a day planner with opinions"></a>
+  <a href="https://github.com/SrushtiSriDatta/ArcScribe"><img src="assets/card-arcscribe.svg" width="49%" alt="ArcScribe: handwriting app, free and offline"></a>
+  <a href="https://github.com/SrushtiSriDatta/Smart-Engery-Meter"><img src="assets/card-meter.svg" width="49%" alt="Smart Energy Meter: cuts the power on thieves. ECMI 2026"></a>
+  <a href="https://github.com/SrushtiSriDatta/Extending-Tamper-Detection-with-Edge-AI"><img src="assets/card-edge.svg" width="49%" alt="Edge AI detector: spots theft in under 4 KB"></a>
+  <a href="https://github.com/SrushtiSriDatta/WriteHub"><img src="assets/card-writehub.svg" width="49%" alt="WriteHub: a blog with its own dashboard"></a>
+  <a href="https://github.com/SrushtiSriDatta/POTD-GFG-LeetCode"><img src="assets/card-potd.svg" width="49%" alt="Daily problems: GFG and LeetCode, one a day"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SrushtiSriDatta/BEVY/releases/latest/download/BEVY.apk"><img src="https://img.shields.io/badge/Get%20BEVY-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Get BEVY"></a>
+  <a href="https://github.com/SrushtiSriDatta/ArcScribe/releases/latest/download/ArcScribe.apk"><img src="https://img.shields.io/badge/Get%20ArcScribe-2A3F9D?style=for-the-badge&logo=android&logoColor=white" alt="Get ArcScribe"></a>
+  <a href="https://srushtisridatta.github.io/BEVY/"><img src="https://img.shields.io/badge/Try%20BEVY%20in%20browser-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try BEVY in browser"></a>
+</p>
+
+## ⚡ Try to steal electricity from my meter
 
 <img src="assets/meter-normal.svg" width="50%" alt="The meter's display reads 0.42 A, 230 V and 96.6 W.">
 
+It's running right now. Pick your move, thief. 😏
+
 <details>
-<summary><b>Open the case and rewire it</b></summary>
+<summary>🔧 <b>Open the case and rewire it</b></summary>
 <br>
 <img src="assets/meter-theft.svg" width="100%" alt="Display: theft alert, power cut off. SMS: Theft Alert: Unauthorized access detected!">
 
@@ -21,7 +44,7 @@ A reed switch felt the case open. The relay cut the power and the owner already 
 </details>
 
 <details>
-<summary><b>Hold a strong magnet against it</b></summary>
+<summary>🧲 <b>Hold a strong magnet against it</b></summary>
 <br>
 <img src="assets/meter-theft.svg" width="100%" alt="Display: theft alert, power cut off. SMS: Theft Alert: Unauthorized access detected!">
 
@@ -30,7 +53,7 @@ Old trick. A Hall sensor is listening for exactly that.
 </details>
 
 <details>
-<summary><b>Plug in more than it allows</b></summary>
+<summary>🔌 <b>Plug in more than it allows</b></summary>
 <br>
 <img src="assets/meter-fault.svg" width="100%" alt="Display: fault, reset required. SMS: Load exceeded 200W. Power cut off permanently. Reset required.">
 
@@ -39,7 +62,7 @@ Over 200 W, the relay trips and stays off until someone resets it.
 </details>
 
 <details>
-<summary><b>Take only a little, every day</b></summary>
+<summary>🤫 <b>Take only a little, every day</b></summary>
 <br>
 <img src="assets/meter-normal.svg" width="50%" alt="The meter's display still reads 0.42 A, 230 V and 96.6 W.">
 
@@ -47,37 +70,46 @@ Nothing happens. **You found the gap.** No sensor trips, because each day looks 
 
 </details>
 
-These are the meter's real rules and messages, straight from [the code](https://github.com/SrushtiSriDatta/Smart-Engery-Meter). My project team and I published it at ECMI 2026 ([paper](https://ieeexplore.ieee.org/document/11603061)).
+<sub>Real rules and messages from [our code](https://github.com/SrushtiSriDatta/Smart-Engery-Meter). Built with my project team, published at ECMI 2026 ([paper](https://ieeexplore.ieee.org/document/11603061)).</sub>
 
-## What I noticed, and what I built
+## 🧰 My toolbox
 
-| I noticed | So I built |
-|---|---|
-| Electricity theft is easy to miss. | **[Smart Energy Meter](https://github.com/SrushtiSriDatta/Smart-Engery-Meter)**<br>Senses tampering, cuts the power and texts the owner. Built with my project team and published at ECMI 2026. |
-| A fixed limit only catches the obvious cases. | **[Edge AI tamper detection](https://github.com/SrushtiSriDatta/Extending-Tamper-Detection-with-Edge-AI)**<br>Learns what theft looks like, in a model under 4 KB, small enough for a microcontroller. |
-| We plan more than a day can hold. | **[BEVY](https://github.com/SrushtiSriDatta/BEVY)**<br>A day planner that understands plain words and tells you what to move. [Get it for Android](https://github.com/SrushtiSriDatta/BEVY/releases/latest/download/BEVY.apk) |
-| Good handwriting apps ask you to pay. | **[ArcScribe](https://github.com/SrushtiSriDatta/ArcScribe)**<br>A free one for Android tablets that works offline. [Get it for Android](https://github.com/SrushtiSriDatta/ArcScribe/releases/latest/download/ArcScribe.apk) |
-| Publishing a post shouldn't need a developer. | **[WriteHub](https://github.com/SrushtiSriDatta/WriteHub)**<br>A blog platform with its own admin dashboard, built during my internship. |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,nodejs,express,mongodb,arduino,tensorflow,sklearn,git,github,vscode&perline=8" alt="C, C++, Python, Java, JavaScript, HTML, CSS, Node.js, Express, MongoDB, Arduino, TensorFlow, scikit-learn, Git, GitHub and VS Code">
+</p>
 
-## What I bring to a team
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Vivado-FF6600?style=flat-square&logo=amd&logoColor=white" alt="Vivado">
+  <img src="https://img.shields.io/badge/Multisim-00A36C?style=flat-square&logo=&logoColor=white" alt="Multisim">
+  <img src="https://img.shields.io/badge/Cadence-A80000?style=flat-square&logo=&logoColor=white" alt="Cadence">
+  <img src="https://img.shields.io/badge/8052%20Assembly-4B5563?style=flat-square&logo=&logoColor=white" alt="8052 Assembly">
+  <img src="https://img.shields.io/badge/ThingSpeak-1E6B45?style=flat-square&logo=&logoColor=white" alt="ThingSpeak">
+</p>
 
-- **Both sides of a product.** I can wire the sensor, write the firmware and build the app people see.
-- **Finished work.** BEVY and ArcScribe are apps you can install today.
-- **Steady practice.** I solve a GFG and a LeetCode problem in Python every day and [keep them here](https://github.com/SrushtiSriDatta/POTD-GFG-LeetCode).
+## 💛 About me
 
-**I work with** C, C++, Python, Java, JavaScript, Node.js, Express, MongoDB, ESP32, Arduino, TensorFlow Lite, Vivado, Multisim and Cadence.
-
-## Background
-
-BE Honours in Electronics and Communication, VTU. Full Stack Web Development Intern at VrishankSoft, February to May 2026. Altium Global Scholarship 2025 and Gita Chaitanya Merit Scholarship.
+- 🎓 **BE Honours in Electronics & Communication**, VTU
+- 🔧 I wire the sensor, write the firmware **and** build the app people see
+- 💻 Interned at **VrishankSoft** as a full-stack web developer (Feb to May 2026)
+- 📄 Co-authored a paper at **ECMI 2026** on catching electricity theft
+- 🏆 **Altium Global Scholarship 2025** and **Gita Chaitanya Merit Scholarship**
+- 🧩 One GFG and one LeetCode problem a day, in Python
+- ☕ Will blame the wire first, then the code
 
 <details>
-<summary>More projects and certifications</summary>
+<summary>📜 <b>Certificates and smaller projects</b></summary>
 <br>
+
+<img src="https://img.shields.io/badge/AWS%20Academy%20Cloud%20Foundations-232F3E?style=flat-square&logo=&logoColor=white" alt="AWS Academy Cloud Foundations">
+<img src="https://img.shields.io/badge/AWS%20Academy%20Machine%20Learning-232F3E?style=flat-square&logo=&logoColor=white" alt="AWS Academy Machine Learning">
+<img src="https://img.shields.io/badge/Cisco%20Python%20Essentials-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Python Essentials">
+<img src="https://img.shields.io/badge/NPTEL%20Programming%20in%20Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="NPTEL Programming in Java">
 
 - **[Java Full Stack Exercises](https://github.com/SrushtiSriDatta/learning-program-solutions)**: weekly solutions from the Cognizant Digital Nurture program
 - **WiFi Secure Communication Using RSA**: encrypted, authenticated WiFi on ESP32
 - **Traffic Control System**: 8052 controller in assembly, simulated in Multisim
-- **Certifications**: AWS Academy Cloud Foundations, AWS Academy Machine Learning Foundations, Cisco Python Essentials, NPTEL Programming in Java
 
 </details>
+
+<img src="assets/footer-pulse.svg" width="100%" alt="Thanks for visiting. No electricity was stolen.">
