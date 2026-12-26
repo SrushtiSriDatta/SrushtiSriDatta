@@ -123,4 +123,4 @@ I got an AI model under 4 KB, and now I want to know how far that idea can go. *
 
 </details>
 
-<img src="assets/footer-pulse.svg" width="100%" alt="Thanks for visiting. No electricity was stolen.">
+<img src="assets/footer-light.svg" width="100%" alt="Thanks for visiting. Last one out, please switch off the light.">
