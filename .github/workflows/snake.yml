@@ -1,0 +1,37 @@
+# Redraws the contribution snake every night and keeps it on the "output" branch.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "37 19 * * *" # 1:07 AM in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#e08a00&color_dots=#e6ece8,#b7e4c7,#74c69d,#2d9c66,#1e6b45
+            dist/snake-dark.svg?color_snake=#f5b041&color_dots=#1b2822,#1f5c40,#2f8f61,#5cc48d,#b4f2d0
+
+      - name: Save the pictures
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "Srushti SriDatta"
+          git config user.email "115145743+SrushtiSriDatta@users.noreply.github.com"
+          git add .
+          git commit -qm "Feed the snake"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" output
