@@ -123,4 +123,13 @@ I got an AI model under 4 KB, and now I want to know how far that idea can go. *
 
 </details>
 
+## 🐍 The only thief I allow
+
+It eats my green days, so I have to keep making more.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SrushtiSriDatta/SrushtiSriDatta/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/SrushtiSriDatta/SrushtiSriDatta/output/snake-light.svg" width="100%" alt="A snake moves across my GitHub contribution grid and eats the green days.">
+</picture>
+
 <img src="assets/footer-light.svg" width="100%" alt="Thanks for visiting. Last one out, please switch off the light.">
